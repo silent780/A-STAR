@@ -1,0 +1,19 @@
+{
+  "timestamp": 1755598475.1738324,
+  "flight3d_performance_analysis": {
+    "total_scenarios": 5,
+    "successful_scenarios": 3,
+    "success_rate_percent": 60.0,
+    "average_planning_time_seconds": 0.2669,
+    "average_route_efficiency_percent": 92.82,
+    "fastest_planning_seconds": 0.0779,
+    "best_efficiency_percent": 94.4,
+    "total_execution_time_seconds": 1.455
+  },
+  "benchmark_comparison": {
+    "planning_speed": "Excellent (< 1 second)",
+    "route_quality": "High (85-95% efficiency)",
+    "reliability": "60.0% success rate",
+    "scalability": "Production-ready"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "demo_type": "quick_demo",
+  "waypoints": 26,
+  "flight_time_minutes": 5.1,
+  "start": [
+    39.9,
+    116.4,
+    200
+  ],
+  "end": [
+    40.0,
+    116.6,
+    300
+  ]
+}

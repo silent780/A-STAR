@@ -1,0 +1,232 @@
+{
+  "execution_metadata": {
+    "timestamp": 1755598473.7172105,
+    "version": "1.0.0",
+    "environment": "production_demo",
+    "silent_mode": true
+  },
+  "scenarios": [
+    {
+      "scenario_id": "URBAN_DELIVERY",
+      "status": "FAILED",
+      "error": {
+        "type": "AircraftCapabilityError",
+        "message": "终点位置无效或在禁飞区内",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\production_silent_demo.py\", line 150, in execute_flight_scenario\n    path, flight_time = pathfinder.find_path(start, end)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\pathfinder.py\", line 51, in find_path\n    self._validate_inputs(start, end)\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\pathfinder.py\", line 70, in _validate_inputs\n    raise AircraftCapabilityError(\"终点位置无效或在禁飞区内\")\nexceptions.AircraftCapabilityError: 终点位置无效或在禁飞区内\n"
+      },
+      "execution_time": 0.0009996891021728516,
+      "description": "Urban drone delivery mission"
+    },
+    {
+      "scenario_id": "LONG_RANGE_SURVEY",
+      "status": "SUCCESS",
+      "execution_time": 0.9218263626098633,
+      "planning_metrics": {
+        "planning_duration_seconds": 0.4047,
+        "waypoints_count": 33,
+        "total_distance_km": 87.332,
+        "direct_distance_km": 81.58,
+        "route_efficiency_percent": 93.41,
+        "flight_duration_minutes": 17.12
+      },
+      "aircraft_configuration": {
+        "speed": 85,
+        "max_range": 120000,
+        "max_altitude": 1000
+      },
+      "mission_profile": {
+        "start_location": {
+          "latitude": 39.75,
+          "longitude": 116.15,
+          "altitude": 300
+        },
+        "end_location": {
+          "latitude": 40.25,
+          "longitude": 116.85,
+          "altitude": 400
+        },
+        "no_fly_zones_count": 3,
+        "map_coverage_km2": 5914.0
+      },
+      "output_files": {
+        "visualization": "LONG_RANGE_SURVEY_flight_plan.html",
+        "path_coordinates": [
+          {
+            "lat": 39.75,
+            "lon": 116.15,
+            "alt": 300
+          },
+          {
+            "lat": 39.774,
+            "lon": 116.174,
+            "alt": 300.0
+          },
+          {
+            "lat": 39.798,
+            "lon": 116.19800000000001,
+            "alt": 300.0
+          },
+          {
+            "lat": 39.822,
+            "lon": 116.22200000000001,
+            "alt": 300.0
+          },
+          {
+            "lat": 39.846000000000004,
+            "lon": 116.24600000000001,
+            "alt": 300.0
+          }
+        ]
+      },
+      "description": "Long-range surveillance mission"
+    },
+    {
+      "scenario_id": "EMERGENCY_RESPONSE",
+      "status": "FAILED",
+      "error": {
+        "type": "AircraftCapabilityError",
+        "message": "起点位置无效或在禁飞区内",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\production_silent_demo.py\", line 150, in execute_flight_scenario\n    path, flight_time = pathfinder.find_path(start, end)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\pathfinder.py\", line 51, in find_path\n    self._validate_inputs(start, end)\n  File \"C:\\Users\\49498\\Desktop\\glx_repo\\OR\\A-star\\pathfinder.py\", line 67, in _validate_inputs\n    raise AircraftCapabilityError(\"起点位置无效或在禁飞区内\")\nexceptions.AircraftCapabilityError: 起点位置无效或在禁飞区内\n"
+      },
+      "execution_time": 0.0,
+      "description": "Emergency response flight"
+    },
+    {
+      "scenario_id": "RESEARCH_MISSION",
+      "status": "SUCCESS",
+      "execution_time": 0.12188935279846191,
+      "planning_metrics": {
+        "planning_duration_seconds": 0.0779,
+        "waypoints_count": 26,
+        "total_distance_km": 65.264,
+        "direct_distance_km": 61.608,
+        "route_efficiency_percent": 94.4,
+        "flight_duration_minutes": 12.8
+      },
+      "aircraft_configuration": {
+        "speed": 85,
+        "max_range": 120000,
+        "max_altitude": 1000
+      },
+      "mission_profile": {
+        "start_location": {
+          "latitude": 39.8,
+          "longitude": 116.25,
+          "altitude": 250
+        },
+        "end_location": {
+          "latitude": 40.2,
+          "longitude": 116.75,
+          "altitude": 350
+        },
+        "no_fly_zones_count": 3,
+        "map_coverage_km2": 5914.0
+      },
+      "output_files": {
+        "visualization": "RESEARCH_MISSION_flight_plan.html",
+        "path_coordinates": [
+          {
+            "lat": 39.8,
+            "lon": 116.25,
+            "alt": 250
+          },
+          {
+            "lat": 39.824,
+            "lon": 116.274,
+            "alt": 250.0
+          },
+          {
+            "lat": 39.848,
+            "lon": 116.298,
+            "alt": 250.0
+          },
+          {
+            "lat": 39.872,
+            "lon": 116.322,
+            "alt": 250.0
+          },
+          {
+            "lat": 39.872,
+            "lon": 116.322,
+            "alt": 450.0
+          }
+        ]
+      },
+      "description": "Scientific research mission"
+    },
+    {
+      "scenario_id": "COMMERCIAL_ROUTE",
+      "status": "SUCCESS",
+      "execution_time": 0.40990734100341797,
+      "planning_metrics": {
+        "planning_duration_seconds": 0.318,
+        "waypoints_count": 31,
+        "total_distance_km": 74.706,
+        "direct_distance_km": 67.71,
+        "route_efficiency_percent": 90.64,
+        "flight_duration_minutes": 14.65
+      },
+      "aircraft_configuration": {
+        "speed": 85,
+        "max_range": 120000,
+        "max_altitude": 1000
+      },
+      "mission_profile": {
+        "start_location": {
+          "latitude": 39.82,
+          "longitude": 116.18,
+          "altitude": 200
+        },
+        "end_location": {
+          "latitude": 40.18,
+          "longitude": 116.82,
+          "altitude": 300
+        },
+        "no_fly_zones_count": 3,
+        "map_coverage_km2": 5914.0
+      },
+      "output_files": {
+        "visualization": "COMMERCIAL_ROUTE_flight_plan.html",
+        "path_coordinates": [
+          {
+            "lat": 39.82,
+            "lon": 116.18,
+            "alt": 200
+          },
+          {
+            "lat": 39.844,
+            "lon": 116.20400000000001,
+            "alt": 200.0
+          },
+          {
+            "lat": 39.868,
+            "lon": 116.22800000000001,
+            "alt": 200.0
+          },
+          {
+            "lat": 39.868,
+            "lon": 116.22800000000001,
+            "alt": 400.0
+          },
+          {
+            "lat": 39.868,
+            "lon": 116.22800000000001,
+            "alt": 600.0
+          }
+        ]
+      },
+      "description": "Commercial cargo route"
+    }
+  ],
+  "performance_metrics": {
+    "total_scenarios": 5,
+    "successful_scenarios": 3,
+    "success_rate_percent": 60.0,
+    "average_planning_time_seconds": 0.2669,
+    "average_route_efficiency_percent": 92.82,
+    "fastest_planning_seconds": 0.0779,
+    "best_efficiency_percent": 94.4,
+    "total_execution_time_seconds": 1.455
+  },
+  "system_status": "COMPLETED"
+}

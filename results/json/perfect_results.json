@@ -1,0 +1,31 @@
+{
+  "execution_time": 1755596548.0635195,
+  "status": "SUCCESS",
+  "flight_metrics": {
+    "waypoints": 31,
+    "total_distance_km": 34.29,
+    "direct_distance_km": 30.57,
+    "flight_duration_minutes": 7.1,
+    "planning_duration_seconds": 0.467,
+    "route_efficiency_percent": 89.2
+  },
+  "aircraft_config": {
+    "speed_ms": 80,
+    "max_range_m": 100000,
+    "max_altitude_m": 800
+  },
+  "mission_profile": {
+    "start_location": {
+      "latitude": 39.87,
+      "longitude": 116.35,
+      "altitude": 200
+    },
+    "end_location": {
+      "latitude": 40.02,
+      "longitude": 116.65,
+      "altitude": 400
+    },
+    "no_fly_zones": 1,
+    "map_area_km2": 986.0
+  }
+}

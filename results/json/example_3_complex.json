@@ -1,0 +1,8 @@
+{
+  "example": "complex_scenario",
+  "waypoints": 32,
+  "distance_km": 56.54,
+  "planning_time_s": 0.236,
+  "complexity_score": 62,
+  "zones_count": 3
+}

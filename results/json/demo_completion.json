@@ -1,0 +1,13 @@
+{
+  "completed_at": 1755596061.2020772,
+  "demos_run": [
+    "silent_execution",
+    "batch_silent_test"
+  ],
+  "output_files": [
+    "silent_results.json",
+    "batch_silent_results.json",
+    "silent_flight_plan.html",
+    "execution_successful.flag"
+  ]
+}

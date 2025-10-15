@@ -1,0 +1,6 @@
+{
+  "timestamp": 1755596061.2010775,
+  "status": "error",
+  "error_type": "TypeError",
+  "error_message": "Aircraft.__init__() got an unexpected keyword argument 'speed'"
+}

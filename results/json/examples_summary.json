@@ -1,0 +1,73 @@
+{
+  "examples_run": 5,
+  "total_waypoints": 117,
+  "results": [
+    {
+      "example": "basic_flight",
+      "waypoints": 28,
+      "distance_km": 33.78,
+      "flight_time_min": 7.0,
+      "planning_time_s": 0.265,
+      "efficiency_percent": 90.5
+    },
+    {
+      "example": "obstacle_avoidance",
+      "waypoints": 31,
+      "distance_km": 34.25,
+      "direct_distance_km": 30.57,
+      "detour_factor": 1.12,
+      "obstacles": 1
+    },
+    {
+      "example": "complex_scenario",
+      "waypoints": 32,
+      "distance_km": 56.54,
+      "planning_time_s": 0.236,
+      "complexity_score": 62,
+      "zones_count": 3
+    },
+    {
+      "example": "quick_planning",
+      "waypoints": 26,
+      "flight_time_min": 4.5,
+      "start": [
+        39.9,
+        116.4,
+        250
+      ],
+      "end": [
+        40.0,
+        116.6,
+        350
+      ]
+    },
+    {
+      "example": "performance_test",
+      "scenarios": [
+        {
+          "scenario": "Small",
+          "planning_time_ms": 51.7,
+          "waypoints": 35,
+          "zones": 1
+        },
+        {
+          "scenario": "Medium",
+          "planning_time_ms": 50.8,
+          "waypoints": 35,
+          "zones": 2
+        },
+        {
+          "scenario": "Large",
+          "planning_time_ms": 51.7,
+          "waypoints": 35,
+          "zones": 3
+        }
+      ],
+      "avg_time_ms": 51.4
+    }
+  ],
+  "output_locations": {
+    "json": "results/json/",
+    "visualizations": "results/visualizations/"
+  }
+}

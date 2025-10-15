@@ -1,0 +1,170 @@
+{
+  "start": {
+    "latitude": 39.75,
+    "longitude": 116.1,
+    "altitude": 200
+  },
+  "end": {
+    "latitude": 40.25,
+    "longitude": 116.9,
+    "altitude": 800
+  },
+  "path_points": 30,
+  "total_distance_km": 95.94830700389798,
+  "direct_distance_km": 88.03044792888507,
+  "flight_time_minutes": 15.991384500649664,
+  "planning_time_seconds": 0.4430994987487793,
+  "efficiency_ratio": 0.9174778657148037,
+  "path_coordinates": [
+    {
+      "latitude": 39.75,
+      "longitude": 116.1,
+      "altitude": 200
+    },
+    {
+      "latitude": 39.78,
+      "longitude": 116.13,
+      "altitude": 200.0
+    },
+    {
+      "latitude": 39.81,
+      "longitude": 116.16,
+      "altitude": 200.0
+    },
+    {
+      "latitude": 39.84,
+      "longitude": 116.19,
+      "altitude": 200.0
+    },
+    {
+      "latitude": 39.84,
+      "longitude": 116.19,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 39.870000000000005,
+      "longitude": 116.22,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 39.900000000000006,
+      "longitude": 116.25,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 39.93000000000001,
+      "longitude": 116.28,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 39.96000000000001,
+      "longitude": 116.31,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 39.99000000000001,
+      "longitude": 116.34,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.02000000000001,
+      "longitude": 116.37,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.05000000000001,
+      "longitude": 116.4,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.08000000000001,
+      "longitude": 116.43,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.08000000000001,
+      "longitude": 116.46000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.08000000000001,
+      "longitude": 116.49000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.110000000000014,
+      "longitude": 116.52000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.110000000000014,
+      "longitude": 116.55000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.140000000000015,
+      "longitude": 116.58000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.140000000000015,
+      "longitude": 116.61000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.140000000000015,
+      "longitude": 116.64000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.170000000000016,
+      "longitude": 116.67000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.170000000000016,
+      "longitude": 116.70000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.170000000000016,
+      "longitude": 116.73000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.20000000000002,
+      "longitude": 116.76000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.20000000000002,
+      "longitude": 116.79000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.23000000000002,
+      "longitude": 116.82000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.23000000000002,
+      "longitude": 116.85000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.23000000000002,
+      "longitude": 116.87000000000002,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.25000000000002,
+      "longitude": 116.89000000000001,
+      "altitude": 500.0
+    },
+    {
+      "latitude": 40.25,
+      "longitude": 116.9,
+      "altitude": 800
+    }
+  ]
+}

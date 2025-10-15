@@ -1,0 +1,70 @@
+{
+  "execution_time": 1755596549.2702415,
+  "total_scenarios": 4,
+  "successful_scenarios": 3,
+  "success_rate_percent": 75.0,
+  "aircraft_type": "Multi-Scenario Test Drone",
+  "detailed_results": [
+    {
+      "test_id": "SCENARIO_01",
+      "status": "SUCCESS",
+      "metrics": {
+        "waypoints": 30,
+        "distance_km": 51.38,
+        "flight_time_min": 11.4,
+        "start_coords": [
+          39.82,
+          116.25,
+          150
+        ],
+        "end_coords": [
+          39.98,
+          116.75,
+          300
+        ]
+      }
+    },
+    {
+      "test_id": "SCENARIO_02",
+      "status": "SUCCESS",
+      "metrics": {
+        "waypoints": 26,
+        "distance_km": 47.51,
+        "flight_time_min": 10.6,
+        "start_coords": [
+          39.85,
+          116.22,
+          200
+        ],
+        "end_coords": [
+          40.05,
+          116.65,
+          400
+        ]
+      }
+    },
+    {
+      "test_id": "SCENARIO_03",
+      "status": "FAILED"
+    },
+    {
+      "test_id": "SCENARIO_04",
+      "status": "SUCCESS",
+      "metrics": {
+        "waypoints": 29,
+        "distance_km": 51.01,
+        "flight_time_min": 11.3,
+        "start_coords": [
+          39.83,
+          116.28,
+          180
+        ],
+        "end_coords": [
+          40.07,
+          116.72,
+          380
+        ]
+      }
+    }
+  ]
+}

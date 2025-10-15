@@ -1,0 +1,15 @@
+{
+  "example": "quick_planning",
+  "waypoints": 26,
+  "flight_time_min": 4.5,
+  "start": [
+    39.9,
+    116.4,
+    250
+  ],
+  "end": [
+    40.0,
+    116.6,
+    350
+  ]
+}

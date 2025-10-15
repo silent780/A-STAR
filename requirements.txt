@@ -1,0 +1,17 @@
+# Flight3D - Core Dependencies
+# Professional 3D Flight Path Planning Library
+
+# Core numerical computing
+numpy>=1.21.0
+
+# 3D visualization and plotting
+plotly>=5.0.0
+
+# Geographic calculations
+geopy>=2.2.0
+
+# Scientific computing
+scipy>=1.8.0
+
+# Python 3.6 compatibility (dataclasses backport)
+dataclasses>=0.6;python_version<"3.7"

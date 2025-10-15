@@ -1,0 +1,8 @@
+{
+  "example": "obstacle_avoidance",
+  "waypoints": 31,
+  "distance_km": 34.25,
+  "direct_distance_km": 30.57,
+  "detour_factor": 1.12,
+  "obstacles": 1
+}

@@ -7,7 +7,7 @@
       "waypoints": 28,
       "distance_km": 33.78,
       "flight_time_min": 7.0,
-      "planning_time_s": 0.265,
+      "planning_time_s": 0.258,
       "efficiency_percent": 90.5
     },
     {
@@ -22,7 +22,7 @@
       "example": "complex_scenario",
       "waypoints": 32,
       "distance_km": 56.54,
-      "planning_time_s": 0.236,
+      "planning_time_s": 0.234,
       "complexity_score": 62,
       "zones_count": 3
     },
@@ -46,19 +46,19 @@
       "scenarios": [
         {
           "scenario": "Small",
-          "planning_time_ms": 51.7,
+          "planning_time_ms": 52.0,
           "waypoints": 35,
           "zones": 1
         },
         {
           "scenario": "Medium",
-          "planning_time_ms": 50.8,
+          "planning_time_ms": 49.5,
           "waypoints": 35,
           "zones": 2
         },
         {
           "scenario": "Large",
-          "planning_time_ms": 51.7,
+          "planning_time_ms": 52.8,
           "waypoints": 35,
           "zones": 3
         }

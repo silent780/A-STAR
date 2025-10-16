@@ -3,19 +3,19 @@
   "scenarios": [
     {
       "scenario": "Small",
-      "planning_time_ms": 51.7,
+      "planning_time_ms": 52.0,
       "waypoints": 35,
       "zones": 1
     },
     {
       "scenario": "Medium",
-      "planning_time_ms": 50.8,
+      "planning_time_ms": 49.5,
       "waypoints": 35,
       "zones": 2
     },
     {
       "scenario": "Large",
-      "planning_time_ms": 51.7,
+      "planning_time_ms": 52.8,
       "waypoints": 35,
       "zones": 3
     }
